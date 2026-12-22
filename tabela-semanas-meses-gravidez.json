@@ -1,0 +1,393 @@
+{
+  "titulo": "Tabela de referência: semanas em meses de gravidez (1 a 42 semanas)",
+  "idioma": "pt-BR",
+  "fonte": "https://micalculadoragestacional.com.br/semanas-em-meses-de-gravidez/",
+  "site": "https://micalculadoragestacional.com.br",
+  "licenca": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt-br) — cite Mi Calculadora Gestacional com link",
+  "observacao": "A conversão de semanas em meses é aproximada: não existe regra única. A contagem obstétrica começa no primeiro dia da DUM. Trimestres: 1º até 13s6d, 2º de 14s0d a 27s6d, 3º a partir de 28s0d.",
+  "meses": [
+    {
+      "mes": 1,
+      "semana_inicio": 1,
+      "semana_fim": 4
+    },
+    {
+      "mes": 2,
+      "semana_inicio": 5,
+      "semana_fim": 8
+    },
+    {
+      "mes": 3,
+      "semana_inicio": 9,
+      "semana_fim": 13
+    },
+    {
+      "mes": 4,
+      "semana_inicio": 14,
+      "semana_fim": 17
+    },
+    {
+      "mes": 5,
+      "semana_inicio": 18,
+      "semana_fim": 22
+    },
+    {
+      "mes": 6,
+      "semana_inicio": 23,
+      "semana_fim": 27
+    },
+    {
+      "mes": 7,
+      "semana_inicio": 28,
+      "semana_fim": 31
+    },
+    {
+      "mes": 8,
+      "semana_inicio": 32,
+      "semana_fim": 35
+    },
+    {
+      "mes": 9,
+      "semana_inicio": 36,
+      "semana_fim": 42
+    }
+  ],
+  "semanas": [
+    {
+      "semana": 1,
+      "dias_desde_dum_inicio": 0,
+      "dias_desde_dum_fim": 6,
+      "mes_aproximado": 1,
+      "trimestre": 1,
+      "marco": "Início da contagem a partir do primeiro dia da última menstruação (DUM); ovulação por volta da semana 2 em ciclos de 28 dias."
+    },
+    {
+      "semana": 2,
+      "dias_desde_dum_inicio": 7,
+      "dias_desde_dum_fim": 13,
+      "mes_aproximado": 1,
+      "trimestre": 1,
+      "marco": "Período em que costuma ocorrer a fecundação (por volta do 14º dia do ciclo)."
+    },
+    {
+      "semana": 3,
+      "dias_desde_dum_inicio": 14,
+      "dias_desde_dum_fim": 20,
+      "mes_aproximado": 1,
+      "trimestre": 1,
+      "marco": "Implantação do embrião; atraso menstrual e teste de gravidez positivo."
+    },
+    {
+      "semana": 4,
+      "dias_desde_dum_inicio": 21,
+      "dias_desde_dum_fim": 27,
+      "mes_aproximado": 1,
+      "trimestre": 1,
+      "marco": "Início do desenvolvimento embrionário; primeira consulta de pré-natal recomendada."
+    },
+    {
+      "semana": 5,
+      "dias_desde_dum_inicio": 28,
+      "dias_desde_dum_fim": 34,
+      "mes_aproximado": 2,
+      "trimestre": 1,
+      "marco": "Batimentos cardíacos do embrião geralmente visíveis no ultrassom transvaginal."
+    },
+    {
+      "semana": 6,
+      "dias_desde_dum_inicio": 35,
+      "dias_desde_dum_fim": 41,
+      "mes_aproximado": 2,
+      "trimestre": 1,
+      "marco": "Formação de órgãos em andamento; enjoos comuns."
+    },
+    {
+      "semana": 7,
+      "dias_desde_dum_inicio": 42,
+      "dias_desde_dum_fim": 48,
+      "mes_aproximado": 2,
+      "trimestre": 1,
+      "marco": "Embrião passa a ser chamado de feto ao fim do período embrionário."
+    },
+    {
+      "semana": 8,
+      "dias_desde_dum_inicio": 49,
+      "dias_desde_dum_fim": 55,
+      "mes_aproximado": 2,
+      "trimestre": 1,
+      "marco": "Primeiro ultrassom obstétrico frequentemente realizado; início do acompanhamento do crescimento."
+    },
+    {
+      "semana": 9,
+      "dias_desde_dum_inicio": 56,
+      "dias_desde_dum_fim": 62,
+      "mes_aproximado": 3,
+      "trimestre": 1,
+      "marco": "Ultrassom do 1º trimestre com medida do comprimento cabeça-nádega (CCN) é o método mais preciso de datação."
+    },
+    {
+      "semana": 10,
+      "dias_desde_dum_inicio": 63,
+      "dias_desde_dum_fim": 69,
+      "mes_aproximado": 3,
+      "trimestre": 1,
+      "marco": "Início do período fetal avançado; rastreamentos do 1º trimestre (11 a 14 semanas)."
+    },
+    {
+      "semana": 11,
+      "dias_desde_dum_inicio": 70,
+      "dias_desde_dum_fim": 76,
+      "mes_aproximado": 3,
+      "trimestre": 1,
+      "marco": "Janela do ultrassom morfológico do 1º trimestre e da translucência nucal (11 a 13 semanas e 6 dias)."
+    },
+    {
+      "semana": 12,
+      "dias_desde_dum_inicio": 77,
+      "dias_desde_dum_fim": 83,
+      "mes_aproximado": 3,
+      "trimestre": 1,
+      "marco": "Fim do período de maior risco de abortamento espontâneo; frequência cardíaca fetal audível com sonar."
+    },
+    {
+      "semana": 13,
+      "dias_desde_dum_inicio": 84,
+      "dias_desde_dum_fim": 90,
+      "mes_aproximado": 3,
+      "trimestre": 1,
+      "marco": "Última semana do 1º trimestre (até 13 semanas e 6 dias)."
+    },
+    {
+      "semana": 14,
+      "dias_desde_dum_inicio": 91,
+      "dias_desde_dum_fim": 97,
+      "mes_aproximado": 4,
+      "trimestre": 2,
+      "marco": "Início do 2º trimestre."
+    },
+    {
+      "semana": 15,
+      "dias_desde_dum_inicio": 98,
+      "dias_desde_dum_fim": 104,
+      "mes_aproximado": 4,
+      "trimestre": 2,
+      "marco": ""
+    },
+    {
+      "semana": 16,
+      "dias_desde_dum_inicio": 105,
+      "dias_desde_dum_fim": 111,
+      "mes_aproximado": 4,
+      "trimestre": 2,
+      "marco": "Alguns exames de rastreamento (como alfafetoproteína) podem ser feitos nesta fase."
+    },
+    {
+      "semana": 17,
+      "dias_desde_dum_inicio": 112,
+      "dias_desde_dum_fim": 118,
+      "mes_aproximado": 4,
+      "trimestre": 2,
+      "marco": ""
+    },
+    {
+      "semana": 18,
+      "dias_desde_dum_inicio": 119,
+      "dias_desde_dum_fim": 125,
+      "mes_aproximado": 5,
+      "trimestre": 2,
+      "marco": "Muitas gestantes começam a sentir os primeiros movimentos do bebê entre 18 e 22 semanas."
+    },
+    {
+      "semana": 19,
+      "dias_desde_dum_inicio": 126,
+      "dias_desde_dum_fim": 132,
+      "mes_aproximado": 5,
+      "trimestre": 2,
+      "marco": ""
+    },
+    {
+      "semana": 20,
+      "dias_desde_dum_inicio": 133,
+      "dias_desde_dum_fim": 139,
+      "mes_aproximado": 5,
+      "trimestre": 2,
+      "marco": "Cerca de metade da gestação; início da janela do ultrassom morfológico do 2º trimestre (20 a 24 semanas)."
+    },
+    {
+      "semana": 21,
+      "dias_desde_dum_inicio": 140,
+      "dias_desde_dum_fim": 146,
+      "mes_aproximado": 5,
+      "trimestre": 2,
+      "marco": ""
+    },
+    {
+      "semana": 22,
+      "dias_desde_dum_inicio": 147,
+      "dias_desde_dum_fim": 153,
+      "mes_aproximado": 5,
+      "trimestre": 2,
+      "marco": "Ultrassom morfológico do 2º trimestre."
+    },
+    {
+      "semana": 23,
+      "dias_desde_dum_inicio": 154,
+      "dias_desde_dum_fim": 160,
+      "mes_aproximado": 6,
+      "trimestre": 2,
+      "marco": ""
+    },
+    {
+      "semana": 24,
+      "dias_desde_dum_inicio": 161,
+      "dias_desde_dum_fim": 167,
+      "mes_aproximado": 6,
+      "trimestre": 2,
+      "marco": "Teste de tolerância à glicose (rastreamento de diabetes gestacional) costuma ser feito entre 24 e 28 semanas."
+    },
+    {
+      "semana": 25,
+      "dias_desde_dum_inicio": 168,
+      "dias_desde_dum_fim": 174,
+      "mes_aproximado": 6,
+      "trimestre": 2,
+      "marco": ""
+    },
+    {
+      "semana": 26,
+      "dias_desde_dum_inicio": 175,
+      "dias_desde_dum_fim": 181,
+      "mes_aproximado": 6,
+      "trimestre": 2,
+      "marco": "Fim da janela do rastreamento de diabetes gestacional (até 28 semanas)."
+    },
+    {
+      "semana": 27,
+      "dias_desde_dum_inicio": 182,
+      "dias_desde_dum_fim": 188,
+      "mes_aproximado": 6,
+      "trimestre": 2,
+      "marco": "Última semana do 2º trimestre (até 27 semanas e 6 dias)."
+    },
+    {
+      "semana": 28,
+      "dias_desde_dum_inicio": 189,
+      "dias_desde_dum_fim": 195,
+      "mes_aproximado": 7,
+      "trimestre": 3,
+      "marco": "Início do 3º trimestre; vacina dTpa indicada a partir desta semana no calendário do Ministério da Saúde."
+    },
+    {
+      "semana": 29,
+      "dias_desde_dum_inicio": 196,
+      "dias_desde_dum_fim": 202,
+      "mes_aproximado": 7,
+      "trimestre": 3,
+      "marco": ""
+    },
+    {
+      "semana": 30,
+      "dias_desde_dum_inicio": 203,
+      "dias_desde_dum_fim": 209,
+      "mes_aproximado": 7,
+      "trimestre": 3,
+      "marco": "Consultas de pré-natal passam a ser mais frequentes."
+    },
+    {
+      "semana": 31,
+      "dias_desde_dum_inicio": 210,
+      "dias_desde_dum_fim": 216,
+      "mes_aproximado": 7,
+      "trimestre": 3,
+      "marco": ""
+    },
+    {
+      "semana": 32,
+      "dias_desde_dum_inicio": 217,
+      "dias_desde_dum_fim": 223,
+      "mes_aproximado": 8,
+      "trimestre": 3,
+      "marco": "Crescimento e ganho de peso acelerados do bebê."
+    },
+    {
+      "semana": 33,
+      "dias_desde_dum_inicio": 224,
+      "dias_desde_dum_fim": 230,
+      "mes_aproximado": 8,
+      "trimestre": 3,
+      "marco": ""
+    },
+    {
+      "semana": 34,
+      "dias_desde_dum_inicio": 231,
+      "dias_desde_dum_fim": 237,
+      "mes_aproximado": 8,
+      "trimestre": 3,
+      "marco": "Bebê geralmente se posiciona para o parto; acompanhamento do bem-estar fetal."
+    },
+    {
+      "semana": 35,
+      "dias_desde_dum_inicio": 238,
+      "dias_desde_dum_fim": 244,
+      "mes_aproximado": 8,
+      "trimestre": 3,
+      "marco": "Pesquisa de estreptococo do grupo B costuma ser feita entre 35 e 37 semanas."
+    },
+    {
+      "semana": 36,
+      "dias_desde_dum_inicio": 245,
+      "dias_desde_dum_fim": 251,
+      "mes_aproximado": 9,
+      "trimestre": 3,
+      "marco": "Início do 9º mês; consultas semanais são comuns."
+    },
+    {
+      "semana": 37,
+      "dias_desde_dum_inicio": 252,
+      "dias_desde_dum_fim": 258,
+      "mes_aproximado": 9,
+      "trimestre": 3,
+      "marco": "Início do termo precoce (37 a 38 semanas e 6 dias)."
+    },
+    {
+      "semana": 38,
+      "dias_desde_dum_inicio": 259,
+      "dias_desde_dum_fim": 265,
+      "mes_aproximado": 9,
+      "trimestre": 3,
+      "marco": ""
+    },
+    {
+      "semana": 39,
+      "dias_desde_dum_inicio": 266,
+      "dias_desde_dum_fim": 272,
+      "mes_aproximado": 9,
+      "trimestre": 3,
+      "marco": "Início do termo completo (39 a 40 semanas e 6 dias)."
+    },
+    {
+      "semana": 40,
+      "dias_desde_dum_inicio": 273,
+      "dias_desde_dum_fim": 279,
+      "mes_aproximado": 9,
+      "trimestre": 3,
+      "marco": "Data provável do parto (DPP) pela regra de Naegele."
+    },
+    {
+      "semana": 41,
+      "dias_desde_dum_inicio": 280,
+      "dias_desde_dum_fim": 286,
+      "mes_aproximado": 9,
+      "trimestre": 3,
+      "marco": "Termo tardio (41 a 41 semanas e 6 dias); acompanhamento intensificado."
+    },
+    {
+      "semana": 42,
+      "dias_desde_dum_inicio": 287,
+      "dias_desde_dum_fim": 293,
+      "mes_aproximado": 9,
+      "trimestre": 3,
+      "marco": "A partir de 42 semanas a gestação é considerada pós-termo."
+    }
+  ]
+}

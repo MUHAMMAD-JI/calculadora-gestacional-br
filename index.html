@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora Gestacional: semanas de gravidez e data provável do parto (DPP)</title>
+<meta name="description" content="Calculadora gestacional gratuita em português: idade gestacional pela DUM, regra de Naegele, ajuste pelo ciclo e DPP na FIV.">
+<style>
+ body{font-family:Arial,Helvetica,sans-serif;background:#fff7fa;color:#333;margin:0;padding:16px;line-height:1.5}
+ main{max-width:720px;margin:0 auto;background:#fff;border:1px solid #f0c6d4;border-radius:12px;padding:20px}
+ h1{color:#b3386a;font-size:24px;margin-top:0} h2{font-size:18px;color:#b3386a}
+ label{display:block;font-size:14px;margin:10px 0 4px}
+ input,select{width:100%;padding:8px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+ button{margin-top:14px;width:100%;padding:10px;border:0;border-radius:8px;background:#b3386a;color:#fff;font-size:15px;cursor:pointer}
+ #out{margin-top:14px;padding:12px;background:#fff7fa;border-radius:8px;display:none}
+ table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px} th,td{border:1px solid #f0c6d4;padding:6px;text-align:left}
+ footer{max-width:720px;margin:16px auto;font-size:13px;color:#555;text-align:center}
+ a{color:#b3386a}
+ .note{font-size:13px;color:#666}
+</style>
+</head>
+<body>
+<main>
+<h1>🤰 Calculadora Gestacional</h1>
+<p>Calcule em quantas <strong>semanas e dias</strong> de gravidez você está, o trimestre, o mês aproximado e a <strong>data provável do parto (DPP)</strong> pela regra de Naegele. Também é possível calcular a DPP na fertilização in vitro (FIV).</p>
+
+<h2>Pela data da última menstruação (DUM)</h2>
+<label for="dum">Primeiro dia da última menstruação (DUM)</label>
+<input type="date" id="dum">
+<label for="ciclo">Duração do ciclo (dias)</label>
+<input type="number" id="ciclo" value="28" min="21" max="45">
+<label for="ref">Data de referência</label>
+<input type="date" id="ref">
+<button type="button" id="btn-dum">Calcular</button>
+
+<h2>Pela FIV (data da transferência)</h2>
+<label for="fiv">Data da transferência embrionária</label>
+<input type="date" id="fiv">
+<label for="emb">Idade do embrião</label>
+<select id="emb"><option value="3">Embrião de 3 dias (D3)</option><option value="5" selected>Blastocisto de 5 dias (D5)</option></select>
+<button type="button" id="btn-fiv">Calcular DPP na FIV</button>
+
+<div id="out" role="status"></div>
+<p class="note">Resultado estimado; confirme sempre com o seu médico no pré-natal.</p>
+
+<h2>Semanas em meses de gravidez</h2>
+<table>
+<tr><th>Mês</th><th>Semanas</th><th>Trimestre</th></tr>
+<tr><td>1º</td><td>1 a 4</td><td>1º</td></tr><tr><td>2º</td><td>5 a 8</td><td>1º</td></tr><tr><td>3º</td><td>9 a 13</td><td>1º</td></tr>
+<tr><td>4º</td><td>14 a 17</td><td>2º</td></tr><tr><td>5º</td><td>18 a 22</td><td>2º</td></tr><tr><td>6º</td><td>23 a 27</td><td>2º</td></tr>
+<tr><td>7º</td><td>28 a 31</td><td>3º</td></tr><tr><td>8º</td><td>32 a 35</td><td>3º</td></tr><tr><td>9º</td><td>36 a 40</td><td>3º</td></tr>
+</table>
+<p class="note">Dados completos (1 a 42 semanas, com marcos obstétricos): <a href="tabela-semanas-meses-gravidez.csv">CSV</a> · <a href="tabela-semanas-meses-gravidez.json">JSON</a>. Tabela explicada em <a href="https://micalculadoragestacional.com.br/semanas-em-meses-de-gravidez/">semanas em meses de gravidez</a>.</p>
+</main>
+<footer>
+<p>Calculadora por <a href="https://micalculadoragestacional.com.br/">Mi Calculadora Gestacional</a>. Tem um blog ou site? Incorpore a <a href="https://micalculadoragestacional.com.br/para-blogs/">calculadora gestacional grátis para blogs e sites</a>.</p>
+<p>Conteúdo sob CC BY 4.0 · Código sob MIT</p>
+</footer>
+<script>
+(function(){
+ var D=86400000;
+ function p(v){var a=(v||"").split("-");if(a.length!==3)return null;var d=new Date(Date.UTC(+a[0],+a[1]-1,+a[2]));return isNaN(d)?null:d;}
+ function hoje(){var n=new Date();return new Date(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()));}
+ function fmt(d){return d.toLocaleDateString("pt-BR",{timeZone:"UTC",day:"2-digit",month:"long",year:"numeric"});}
+ function iso(d){return d.toISOString().slice(0,10);}
+ function mes(w){var t=[[4,1],[8,2],[13,3],[17,4],[22,5],[27,6],[31,7],[35,8],[99,9]];for(var i=0;i<t.length;i++)if(w<=t[i][0])return t[i][1];}
+ function tri(d){return d<=97?"1º trimestre":(d<=195?"2º trimestre":"3º trimestre");}
+ var out=document.getElementById("out");
+ document.getElementById("ref").value=iso(hoje());
+ function show(h){out.innerHTML=h;out.style.display="block";}
+ document.getElementById("btn-dum").onclick=function(){
+  var dum=p(document.getElementById("dum").value), ref=p(document.getElementById("ref").value)||hoje();
+  var ciclo=parseInt(document.getElementById("ciclo").value,10)||28;
+  if(!dum){show("Informe a data da última menstruação.");return;}
+  var aj=ciclo-28, dias=Math.round((ref-dum)/D)-aj;
+  if(dias<0){show("A data de referência é anterior à DUM.");return;}
+  var dpp=new Date(dum.getTime()+(280+aj)*D), s=Math.floor(dias/7), r=dias%7;
+  var h="<strong>Idade gestacional:</strong> "+s+" semanas e "+r+" dias<br><strong>Trimestre:</strong> "+tri(dias)+"<br>";
+  if(s>=1&&s<=42)h+="<strong>Mês aproximado:</strong> "+mes(s)+"º mês<br>";
+  h+="<strong>Data provável do parto (DPP):</strong> "+fmt(dpp)+(aj?" (ajustada para ciclo de "+ciclo+" dias)":"")+"<br><strong>Dias restantes até a DPP:</strong> "+Math.max(0,Math.round((dpp-ref)/D));
+  if(s>42)h+="<br>A idade calculada passa de 42 semanas; confira a DUM.";
+  show(h);
+ };
+ document.getElementById("btn-fiv").onclick=function(){
+  var f=p(document.getElementById("fiv").value), e=parseInt(document.getElementById("emb").value,10);
+  if(!f){show("Informe a data da transferência.");return;}
+  var dpp=new Date(f.getTime()+(266-e)*D), ref=hoje();
+  var dias=Math.round((ref-f)/D)+e+14;
+  var h="<strong>DPP na FIV:</strong> "+fmt(dpp);
+  if(dias>=0)h+="<br><strong>Idade gestacional hoje:</strong> "+Math.floor(dias/7)+" semanas e "+((dias%7)===1?" dia":" dias");
+  show(h);
+ };
+})();
+</script>
+</body>
+</html>
