@@ -18,6 +18,8 @@ Demo interativa (GitHub Pages): https://muhammad-ji.github.io/calculadora-gestac
 | [`tabela-semanas-meses-gravidez.json`](tabela-semanas-meses-gravidez.json) | A mesma tabela em JSON, com metadados e fonte |
 | [`LICENSE`](LICENSE) | Conteúdo sob CC BY 4.0; código sob MIT |
 
+- [Tabela de DPP por DUM — 2027](tabela-dpp-por-dum-2027.md): data provável do parto e datas-marco para cada DUM de 2027
+
 ---
 
 ## 1. Idade gestacional pela DUM
